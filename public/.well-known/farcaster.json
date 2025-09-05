@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "Dream Weaver",
+    "subtitle": "Built with Zara",
+    "description": "Dream Weaver is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://45d21a012ab74cce93bf0db91f14bff1-98ic.vercel.app",
+    "splashImageUrl": "https://45d21a012ab74cce93bf0db91f14bff1-98ic.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://45d21a012ab74cce93bf0db91f14bff1-98ic.vercel.app/image.png",
+    "tagline": "Dream Weaver",
+    "screenshotUrls": [
+      "https://45d21a012ab74cce93bf0db91f14bff1-98ic.vercel.app/screenshot.png",
+      "https://45d21a012ab74cce93bf0db91f14bff1-98ic.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://45d21a012ab74cce93bf0db91f14bff1-98ic.vercel.app/api/webhook"
+  }
+}

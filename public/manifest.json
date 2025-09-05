@@ -1,0 +1,14 @@
+{
+  "name": "Dream Weaver",
+  "description": "Dream Weaver is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://45d21a01-2ab7-4cce-93bf-0db91f14bff1.vercel.app",
+  "properties": {
+    "app": {
+      "name": "Dream Weaver",
+      "description": "Dream Weaver is a Base Mini App built with Zara.",
+      "url": "https://45d21a01-2ab7-4cce-93bf-0db91f14bff1.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
